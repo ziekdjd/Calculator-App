@@ -1,0 +1,10 @@
+C:\Users\Student\Documents\Derilo, Ged Ezikiel D\C++\3 Final\CalculatorApp\CalculatorApp\bin\Debug\CalculatorApp.exe.config
+C:\Users\Student\Documents\Derilo, Ged Ezikiel D\C++\3 Final\CalculatorApp\CalculatorApp\bin\Debug\CalculatorApp.exe
+C:\Users\Student\Documents\Derilo, Ged Ezikiel D\C++\3 Final\CalculatorApp\CalculatorApp\bin\Debug\CalculatorApp.pdb
+C:\Users\Student\Documents\Derilo, Ged Ezikiel D\C++\3 Final\CalculatorApp\CalculatorApp\obj\Debug\CalculatorApp.csproj.AssemblyReference.cache
+C:\Users\Student\Documents\Derilo, Ged Ezikiel D\C++\3 Final\CalculatorApp\CalculatorApp\obj\Debug\CalculatorApp.Properties.Resources.resources
+C:\Users\Student\Documents\Derilo, Ged Ezikiel D\C++\3 Final\CalculatorApp\CalculatorApp\obj\Debug\CalculatorApp.csproj.GenerateResource.cache
+C:\Users\Student\Documents\Derilo, Ged Ezikiel D\C++\3 Final\CalculatorApp\CalculatorApp\obj\Debug\CalculatorApp.csproj.CoreCompileInputs.cache
+C:\Users\Student\Documents\Derilo, Ged Ezikiel D\C++\3 Final\CalculatorApp\CalculatorApp\obj\Debug\CalculatorApp.exe
+C:\Users\Student\Documents\Derilo, Ged Ezikiel D\C++\3 Final\CalculatorApp\CalculatorApp\obj\Debug\CalculatorApp.pdb
+C:\Users\Student\Documents\Derilo, Ged Ezikiel D\C++\3 Final\CalculatorApp\CalculatorApp\obj\Debug\CalculatorApp.CalculatorApp.resources
